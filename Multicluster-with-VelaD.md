@@ -3,7 +3,7 @@
 There are many [scenarios](https://kubevela.net/docs/case-studies/multi-cluster#introduction) that developers may want 
 to deploy their application across multi-clusters.
 This article will introduce you to how make use of VelaD to try multi-cluster features of KubeVela.
-If you don't know the basic use of VelaD, you can follow this [document](Deliver-First-App)
+If you don't know the basic use of VelaD, you can follow this [document](Deliver-First-App).
 
 ## Prerequisite
 
