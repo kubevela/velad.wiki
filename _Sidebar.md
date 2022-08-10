@@ -1,7 +1,8 @@
 ### Overview
 
-- [Home](https://github.com/kubevela/velad/wiki)
-- [Quick start](Deliver-First-App)
+[Home](https://github.com/kubevela/velad/wiki)
+
+[Quick start](Deliver-First-App)
 
 ### Tutorials
 
