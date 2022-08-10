@@ -1,5 +1,3 @@
-# Develop KubeVela with VelaD
-
 It's easy to use VelaD to get a local KubeVela development environment. This document will show you how to create a 
 KubeVela controller (vela-core) development environment.
 
