@@ -7,7 +7,7 @@ VelaD can help you set up KubeVela on your computer. This wiki will focus on sev
 
 ## Install VelaD
 
-This is quite easy. Depends on your system, run one of scripts below.
+VelaD provide a one-line install script. Depends on your system, run one of scripts below.
 
 - **Linux/macOS**
 ```shell
