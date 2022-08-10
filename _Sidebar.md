@@ -5,8 +5,8 @@
 
 ### Tutorials
 
-- [Access Service](Access-Service-in-VelaD)
-- [Expose Cluster](Expose-Cluster)
+- [Access Service in VelaD](Access-Service-in-VelaD)
+- [Expose VelaD Cluster](Expose-Cluster)
 - [Multicluster with VelaD](Multicluster-with-VelaD)
 
 ### Development
