@@ -1,5 +1,3 @@
-# Expose Cluster
-
 Sometimes you want to use a remote server instead of a laptop to host VelaD cluster. You need to expose your cluster to
 the cluster so that you can access it from your computer. This document show you how to access a remote VelaD cluster.
 
