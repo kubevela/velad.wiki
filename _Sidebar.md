@@ -8,7 +8,7 @@
 - [Access Service in VelaD](Access-Service-in-VelaD)
 - [Expose VelaD Cluster](Expose-Cluster)
 - [Multicluster with VelaD](Multicluster-with-VelaD)
-- [High Availability](Deploy-VelaD-with-High-Availability)
+- [High Availability Setup](Deploy-VelaD-with-High-Availability)
 
 ### Development
 
