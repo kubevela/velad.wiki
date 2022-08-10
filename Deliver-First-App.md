@@ -1,4 +1,4 @@
-VelaD can help you set up KubeVela on your computer. In this wiki will focus on several points
+VelaD can help you set up KubeVela on your computer. This wiki will focus on several points
 
 1. Install VelaD
 2. Use VelaD to setup KubeVela
